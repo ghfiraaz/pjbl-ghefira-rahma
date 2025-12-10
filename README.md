@@ -42,3 +42,10 @@ npm run build
 ```sh
 npm run lint
 ```
+
+Nama: Ghefira Rahma
+NIM: 1201224058
+Kelas: S1SI-22-001
+### Link Video Loom 
+https://www.loom.com/share/b2d2120e96994f438383fa0cc027a439
+
